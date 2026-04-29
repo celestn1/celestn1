@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/celestine-ntadi-736501133/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://medium.com/@celestn"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
-  <a href="mailto:contactilec@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:decelestn@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/celestn1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
@@ -156,11 +156,11 @@ I'm looking to collaborate on:
 ## <img src="https://cdn.simpleicons.org/githubactions/2088FF" height="22" align="center"/> GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=celestn1&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true" alt="Celestine's GitHub stats" />
+  <img src="https://stats.celestn.com/api?username=celestn1&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true" alt="Celestine's GitHub stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=celestn1&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img src="https://stats.celestn.com/api/top-langs/?username=celestn1&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
   <img src="https://github-readme-streak-stats.herokuapp.com?user=celestn1&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak Stats" />
 </p>
 
