@@ -116,11 +116,12 @@ I enjoy building resilient systems end to end, from infrastructure and CI/CD pip
 ## <img src="https://cdn.simpleicons.org/credly/FF6F00" height="22" align="center"/> Certifications
 
 <p>
-  <img src="https://img.shields.io/badge/AWS_Cloud_Practitioner-In_View-F7A81B?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner" />
-  <img src="https://img.shields.io/badge/Microsoft_MCSE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft MCSE" />
-  <img src="https://img.shields.io/badge/ITIL_v3_Foundation-602C50?style=for-the-badge&logo=itil&logoColor=white" alt="ITIL v3 Foundation" />
-  <img src="https://img.shields.io/badge/CCNA-1D63ED?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Certified Network Associate" />
-  <img src="https://img.shields.io/badge/5G_Cloud_&_Virtualization-000000?style=for-the-badge&logo=5g&logoColor=white" alt="5G Cloud and Virtualization" />
+  <img src="https://img.shields.io/badge/AWS_Solutions_Architect_Associate-In%20View-F7A81B?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Solutions Architect – Associate (In View)" />
+  <img src="https://img.shields.io/badge/AWS_Cloud_Practitioner-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner" />
+  <img src="https://img.shields.io/badge/Microsoft_MCSE-Certified-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft MCSE" />
+  <img src="https://img.shields.io/badge/ITIL_v3_Foundation-Certified-602C50?style=for-the-badge&logo=itil&logoColor=white" alt="ITIL v3 Foundation" />
+  <img src="https://img.shields.io/badge/CCNA-Certified-1D63ED?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Certified Network Associate" />
+  <img src="https://img.shields.io/badge/5G_Cloud_%26_Virtualization-Certified-000000?style=for-the-badge&logoColor=white" alt="5G Cloud and Virtualization" />
 </p>
 
 ---
